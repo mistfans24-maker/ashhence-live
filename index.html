@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#070707">
+  <meta name="description" content="Ashenence — Blox Fruits crew for PvP, wars and community.">
+  <meta property="og:title" content="ASHENENCE">
+  <meta property="og:description" content="Blox Fruits crew for PvP, wars and community.">
+  <meta property="og:type" content="website">
+  <title>ASHENENCE — Blox Fruits Crew</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.min.css">
+  <style>.home-gif{z-index:0!important}</style>
+</head>
+<body>
+  <div class="intro-screen" id="introScreen" aria-label="Loading Ashenence">
+    <div class="intro-atmosphere" aria-hidden="true"></div>
+    <div class="intro-embers" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="intro-mark">
+      <span class="intro-kicker">BLOX FRUITS CREW / EST. 2026</span>
+      <span class="intro-sigil" aria-hidden="true"><svg viewBox="0 0 24 24"><path pathLength="100" d="M12 1.8 22.2 12 12 22.2 1.8 12Z"/></svg><em>A</em></span>
+      <div class="intro-word"><span>ASHENENCE</span></div>
+      <div class="intro-loader"><i id="introProgress"></i></div>
+      <div class="intro-meta"><span id="introStatus">PREPARING THE CREW</span><strong id="introPercent">00</strong></div>
+    </div>
+    <div class="intro-release" aria-hidden="true"></div>
+  </div>
+  <div class="grain"></div>
+  <div class="unpaid-watermark" aria-hidden="true">
+    <span>NOT TO BE COPIED · MR.ASV ORIGINAL · NOT TO BE COPIED · MR.ASV ORIGINAL</span>
+    <span>NOT TO BE COPIED · MR.ASV ORIGINAL · NOT TO BE COPIED · MR.ASV ORIGINAL</span>
+    <span>NOT TO BE COPIED · MR.ASV ORIGINAL · NOT TO BE COPIED · MR.ASV ORIGINAL</span>
+  </div>
+  <div class="custom-cursor" id="customCursor" aria-hidden="true"><i></i><b></b></div>
+  <canvas class="ash-canvas" id="ashCanvas" aria-hidden="true"></canvas>
+  <div class="cursor-light" id="cursorLight"></div>
+
+  <header class="topbar">
+    <button class="brand nav-trigger" data-view="home" aria-label="Home">
+      <span class="brand-glyph">A</span>
+      <span>ASHENENCE</span>
+    </button>
+
+    <nav class="window-nav" id="windowNav">
+      <button class="nav-trigger active" data-view="home">HOME</button>
+      <button class="nav-trigger" data-view="about">ABOUT</button>
+      <button class="nav-trigger" data-view="owners">OWNERS</button>
+      <button class="nav-trigger" data-view="war">WAR TEAMS</button>
+      <button class="nav-trigger" data-view="join">JOIN</button>
+      <button class="nav-trigger" data-view="values">VALUES</button>
+    </nav>
+<a class="discord-btn" href="https://discord.gg/ashenencebf" target="_blank" rel="noopener noreferrer">
+      ENTER DISCORD <span>↗</span>
+    </a>
+  </header>
+  <aside class="asv-test-banner" role="note"><span>TEST WEBSITE</span><b>BY MR ASV</b></aside>
+
+  <main class="desktop" id="desktop">
+
+    <!-- HOME -->
+    <section class="app-view active" data-view-panel="home">
+      <div class="view-frame home-window">
+        <div class="view-bar">
+          <div class="view-title"><span class="status-dot"></span> ASHENENCE / HOME</div>
+          <div class="view-meta">250 MEMBERS · EU / AS</div>
+        </div>
+
+        <div class="home-stage" id="homeStage">
+          <div class="home-gif" aria-hidden="true"></div>
+          <div class="home-cinematic-overlay" aria-hidden="true"></div>
+          <div class="home-vignette" aria-hidden="true"></div>
+          <div class="scanlines" aria-hidden="true"></div>
+          <div class="grid-bg"></div>
+          <div class="red-haze haze-one"></div>
+          <div class="red-haze haze-two"></div>
+          <div class="floating-ash" id="floatingAsh" aria-hidden="true"></div>
+
+          <div class="home-copy">
+            <p class="micro">BLOX FRUITS CREW</p>
+            <div class="hero-word" id="heroWord">
+              <div class="outline">ASHENENCE</div>
+              <div class="solid" data-text="ASHENENCE">ASHENENCE</div>
+            </div>
+
+            <div class="home-bottom">
+              <div>
+                <h1>PvP, wars and community.<br>All in one place.</h1>
+                <p>A competitive Blox Fruits crew with active players across EU and AS.</p>
+              </div>
+              <div class="home-actions">
+                <a href="https://discord.gg/ashenencebf" target="_blank" rel="noopener noreferrer" class="primary">
+                  ENTER THE SERVER <span>↗</span>
+                </a>
+                <button class="secondary nav-trigger" data-view="values">OPEN VALUES →</button>
+              </div>
+            </div>
+
+            <div class="stat-row">
+              <div><strong>250</strong><span>MEMBERS</span></div>
+              <div><strong>EU / AS</strong><span>REGIONS</span></div>
+              <div><strong>PVP</strong><span>WAR FOCUS</span></div>
+              <div><strong>ACTIVE</strong><span>COMMUNITY</span></div>
+            </div>
+
+            <div class="home-dock">
+              <button class="dock-card" id="copyInviteHome">
+                <span>01</span><strong>COPY INVITE</strong><small>discord.gg/ashenencebf</small><b>↗</b>
+              </button>
+              <button class="dock-card nav-trigger" data-view="war">
+                <span>02</span><strong>WAR TEAMS</strong><small>View Ashenence war units</small><b>→</b>
+              </button>
+              <button class="dock-card nav-trigger" data-view="owners">
+                <span>03</span><strong>OWNERS</strong><small>Meet the leadership</small><b>→</b>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="app-view" data-view-panel="about">
+      <div class="view-frame content-window">
+        <div class="view-bar">
+          <div class="view-title">ASHENENCE / ABOUT</div>
+          <div class="view-meta">01</div>
+        </div>
+
+        <div class="about-layout">
+          <aside class="giant-index">01</aside>
+          <div class="about-main">
+            <p class="red-label">ABOUT THE CREW</p>
+            <h2>Competitive when needed.<br>Relaxed when not.</h2>
+
+            <div class="two-col-copy">
+              <p>Ashenence is a Blox Fruits crew focused on PvP, wars and an active community across EU and AS.</p>
+              <p>The goal is simple: keep the server organized and enjoyable while giving competitive players room to improve.</p>
+            </div>
+
+            <div class="feature-row">
+              <div><span>01</span><strong>PvP</strong><small>Practice, sets and improvement.</small></div>
+              <div><span>02</span><strong>Wars</strong><small>Organized teams and matchups.</small></div>
+              <div><span>03</span><strong>Community</strong><small>Not everything has to be ranked.</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OWNERS -->
+    <section class="app-view" data-view-panel="owners">
+      <div class="view-frame content-window">
+        <div class="view-bar">
+          <div class="view-title">ASHENENCE / OWNERS</div>
+          <div class="view-meta">02</div>
+        </div>
+
+        <div class="owners-layout">
+          <div class="owners-heading">
+            <p class="red-label">LEADERSHIP</p>
+            <h2>Owners.</h2>
+            <p class="owners-sub">Ashenence is led by cxsh and fischi — two owners keeping the crew sharp, organized and moving in one direction.</p>
+          </div>
+
+          <div class="owner-grid">
+            <article class="owner-card cxsh-card" data-owner="cxsh" title="Open profile">
+              <div class="owner-bg owner-bg-cxsh" aria-hidden="true"></div>
+              <div class="owner-top"><span>01 / OWNER</span><span>ABSOLUTE DIVINITY</span></div>
+              <div class="owner-letter">C</div>
+              <div class="owner-bottom"><h3>cxsh</h3><p>OWNER / DIRECTION</p><small>OPEN PROFILE ↗</small></div>
+            </article>
+
+            <article class="owner-card fischi-card" data-owner="fischi" title="Open profile">
+              <div class="owner-bg owner-bg-fischi" aria-hidden="true"></div>
+              <div class="owner-top"><span>02 / OWNER</span><span>ABSOLUTE DIVINITY</span></div>
+              <div class="owner-letter">F</div>
+              <div class="owner-bottom"><h3>fischi</h3><p>OWNER / OPERATIONS</p><small>OPEN PROFILE ↗</small></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WAR TEAMS -->
+    <section class="app-view" data-view-panel="war">
+      <div class="view-frame content-window">
+        <div class="view-bar">
+          <div class="view-title">ASHENENCE / WAR TEAMS</div>
+          <div class="view-meta">03</div>
+        </div>
+
+        <div class="war-layout">
+          <div class="war-heading">
+            <div>
+              <p class="red-label">CURRENT ORDER</p>
+              <h2>War teams.</h2>
+            </div>
+            <p>Current team order used for Ashenence wars and PvP organization.</p>
+          </div>
+
+                    <div class="war-table">
+            <div class="team-row" data-team="Z"><span>01</span><b>Z</b><div><small>ASHENENCE WAR TEAM</small><strong>TEAM Z</strong></div><em>WAR UNIT</em><i>VIEW TEAM</i></div>
+            <div class="team-row" data-team="U"><span>02</span><b>U</b><div><small>ASHENENCE WAR TEAM</small><strong>TEAM U</strong></div><em>WAR UNIT</em><i>VIEW TEAM</i></div>
+            <div class="team-row" data-team="Y"><span>03</span><b>Y</b><div><small>ASHENENCE WAR TEAM</small><strong>TEAM Y</strong></div><em>WAR UNIT</em><i>VIEW TEAM</i></div>
+            <div class="team-row" data-team="X"><span>04</span><b>X</b><div><small>ASHENENCE WAR TEAM</small><strong>TEAM X</strong></div><em>WAR UNIT</em><i>VIEW TEAM</i></div>
+            <div class="team-row" data-team="S"><span>05</span><b>S</b><div><small>ASHENENCE WAR TEAM</small><strong>TEAM S</strong></div><em>WAR UNIT</em><i>VIEW TEAM</i></div>
+            <div class="team-row" data-team="A"><span>06</span><b>A</b><div><small>ASHENENCE WAR TEAM</small><strong>TEAM A</strong></div><em>WAR UNIT</em><i>VIEW TEAM</i></div>
+          </div>
+
+          <div class="war-tags"><span>FT5</span><span>1V1</span><span>2V2+</span><span>WAR ROSTERS</span></div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- JOIN / RECRUITMENT -->
+    <section class="app-view" data-view-panel="join">
+      <div class="view-frame content-window">
+        <div class="view-bar">
+          <div class="view-title">ASHENENCE / JOIN</div>
+          <div class="view-meta">04</div>
+        </div>
+
+        
+        <div class="join-layout">
+          <div class="join-bg join-bg-cx" aria-hidden="true"></div>
+          <div class="join-bg join-bg-fi" aria-hidden="true"></div>
+
+          <div class="join-left">
+            <div class="join-visual-stack" aria-hidden="true">
+              <div class="join-visual visual-akaza"></div>
+              <div class="join-visual visual-fischi"></div>
+            </div>
+
+            <p class="red-label">RECRUITMENT</p>
+            <h2>Want in?</h2>
+            <p class="join-lead">You don't need a dramatic application. Join the server, check the current requirements and go from there.</p>
+
+            <div class="join-actions">
+              <a class="join-primary" href="https://discord.gg/ashenencebf" target="_blank" rel="noopener noreferrer">
+                ENTER DISCORD <span>↗</span>
+              </a>
+              <button id="copyInviteJoin">COPY INVITE</button>
+            </div>
+
+            <div class="invite-box">
+              <span>SERVER INVITE</span>
+              <strong>discord.gg/ashenencebf</strong>
+              <button id="copyInviteBox">COPY</button>
+            </div>
+          </div>
+
+          <div class="join-right">
+            <div class="join-card join-card-1">
+              <div class="join-card-art art-akaza" aria-hidden="true"></div>
+              <span>01</span>
+              <h3>Be active.</h3>
+              <p>The server works better when members actually use it.</p>
+            </div>
+            <div class="join-card join-card-2">
+              <span>02</span>
+              <h3>Don't be unbearable.</h3>
+              <p>Competitive is fine. Constant drama isn't useful to anyone.</p>
+            </div>
+            <div class="join-card join-card-3">
+              <span>03</span>
+              <h3>Improve.</h3>
+              <p>If you're here for PvP, be willing to practice and take feedback.</p>
+            </div>
+            <div class="join-card join-card-4">
+              <div class="join-card-art art-fischi" aria-hidden="true"></div>
+              <span>04</span>
+              <h3>Check current requirements.</h3>
+              <p>Any bounty, region or tryout requirements can change, so Discord is the source of truth.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- VALUES -->
+    <section class="app-view" data-view-panel="values">
+      <div class="view-frame values-window">
+        <div class="view-bar">
+          <div class="view-title">ASHENENCE / VALUES</div>
+          <div class="values-tabs">
+            <button class="value-tab active" data-value-tab="calculator">CALCULATOR</button>
+            <button class="value-tab" data-value-tab="market">MARKET INDEX</button>
+          </div>
+        </div>
+
+        <div class="value-screen active" data-value-screen="calculator">
+          <div class="value-screen-head final-value-head">
+            <div>
+              <p class="red-label">TRADING TOOL</p>
+              <h2>Trade calculator.</h2>
+            </div>
+            <div class="value-meta">
+              <span>PHYSICAL + PERMANENT</span>
+              <strong>4 ITEMS / SIDE</strong>
+            </div>
+          </div>
+
+          <div class="trade-toolbar final-toolbar">
+            <div class="trade-toolbar-left">
+              <button id="clearYour">CLEAR YOURS</button>
+              <button id="clearTheir">CLEAR THEIRS</button>
+            </div>
+            <div class="trade-toolbar-right">
+              <button id="swapTrade">⇄ SWAP</button>
+              <button id="copyTrade" class="accent-tool">COPY TRADE</button>
+              <button id="copyTradeLink" class="share-tool">COPY LINK</button>
+            </div>
+          </div>
+
+          <div class="offer-calculator">
+            <section class="offer-side your-side">
+              <div class="offer-user-pill">↓ <span>YOU</span></div>
+
+              <div class="offer-summary">
+                <div>
+                  <span class="summary-icon value-icon">$</span>
+                  <div><small>TOTAL VALUE</small><strong id="yourTotal">0</strong></div>
+                </div>
+                <div>
+                  <span class="summary-icon demand-icon">↗</span>
+                  <div><small>AVG DEMAND</small><strong id="yourDemand">0/10</strong></div>
+                </div>
+                <div>
+                  <span class="summary-icon item-icon">#</span>
+                  <div><small>ITEMS</small><strong id="yourCount">0 / 4</strong></div>
+                </div>
+              </div>
+
+              <div class="offer-slots" id="yourSlots"></div>
+            </section>
+
+            <aside class="trade-core">
+              <div class="trade-core-label">TRADE CHECK</div>
+              <div class="trade-score" id="tradeScore">
+                <span>RESULT</span>
+                <strong>—</strong>
+                <small>BUILD BOTH SIDES</small>
+              </div>
+              <div class="core-divider"><span>VS</span></div>
+              <div class="balance-bar">
+                <div id="balanceFill"></div>
+                <i class="balance-center" aria-hidden="true"></i>
+                <i class="balance-marker" id="balanceMarker" aria-hidden="true"></i>
+              </div>
+              <div class="balance-labels"><span>YOU</span><span>THEM</span></div>
+              <div class="trade-difference" id="tradeDifference">ADD BOTH OFFERS</div>
+              <button id="resetTrade" class="core-reset">RESET</button>
+            </aside>
+
+            <section class="offer-side their-side">
+              <div class="offer-user-pill them-pill">↑ <span>THEM</span></div>
+
+              <div class="offer-summary">
+                <div>
+                  <span class="summary-icon value-icon">$</span>
+                  <div><small>TOTAL VALUE</small><strong id="theirTotal">0</strong></div>
+                </div>
+                <div>
+                  <span class="summary-icon demand-icon">↗</span>
+                  <div><small>AVG DEMAND</small><strong id="theirDemand">0/10</strong></div>
+                </div>
+                <div>
+                  <span class="summary-icon item-icon">#</span>
+                  <div><small>ITEMS</small><strong id="theirCount">0 / 4</strong></div>
+                </div>
+              </div>
+
+              <div class="offer-slots" id="theirSlots"></div>
+            </section>
+          </div>
+
+          <div class="trade-foot final-trade-foot">
+            <span>Values are a reference. Demand still matters.</span>
+            <a href="https://www.game.guide/blox-fruits-value-list" target="_blank" rel="noopener noreferrer">VALUE SOURCE ↗</a>
+          </div>
+        </div>
+
+        <div class="value-screen market-screen" data-value-screen="market">
+          <div class="market-head">
+            <div>
+              <p class="red-label">MARKET INDEX</p>
+              <h2>Fruit values.</h2>
+            </div>
+            <div class="market-controls">
+              <input id="marketSearch" type="search" placeholder="SEARCH FRUIT...">
+              <select id="marketSort" aria-label="Sort fruits">
+                <option value="value-desc">VALUE ↓</option>
+                <option value="perm-desc">PERM ↓</option>
+                <option value="demand-desc">DEMAND ↓</option>
+                <option value="name-asc">NAME A-Z</option>
+              </select>
+              <div class="market-mode" id="marketMode">
+                <button class="active" data-market-mode="both">BOTH</button>
+                <button data-market-mode="physical">PHYSICAL</button>
+                <button data-market-mode="permanent">PERM</button>
+              </div>
+            </div>
+          </div>
+          <div class="market-summary">
+            <span id="marketCount">0 FRUITS</span>
+            <span>TIP: PRESS <b>/</b> TO SEARCH</span>
+          </div>
+          <div class="market-grid" id="marketGrid"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <button class="nav-trigger active" data-view="home" aria-label="Home">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.7 12 3l9 7.7V21h-6v-6H9v6H3z"/></svg>
+      <small>HOME</small>
+    </button>
+    <button class="nav-trigger" data-view="about" aria-label="About">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10v7M12 7h.01"/></svg>
+      <small>ABOUT</small>
+    </button>
+    <button class="nav-trigger" data-view="owners" aria-label="Owners">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="16.5" cy="9" r="2.5"/><path d="M3.5 20c.5-4 2.4-6 5.5-6s5 2 5.5 6M14 15c3.2-.2 5.2 1.5 6 5"/></svg>
+      <small>OWNERS</small>
+    </button>
+    <button class="nav-trigger" data-view="war" aria-label="War Teams">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 4 12 16M18 4 6 20M8.2 6.2 5 3M15.8 6.2 19 3M8.2 17.8 5 21M15.8 17.8 19 21"/></svg>
+      <small>WAR</small>
+    </button>
+    <button class="nav-trigger" data-view="join" aria-label="Join">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 5h7v14h-7M4 12h11M10 7l5 5-5 5"/></svg>
+      <small>JOIN</small>
+    </button>
+    <button class="nav-trigger" data-view="values" aria-label="Values">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18 9 13l4 4 7-9M16 8h4v4"/></svg>
+      <small>VALUES</small>
+    </button>
+  </nav>
+
+
+  <footer class="bottom-status">
+    <span>ASHENENCE</span>
+    <span id="currentWindow">HOME</span>
+    <span class="status-shortcuts"><b>1–6</b> WINDOWS · <b>/</b> VALUE SEARCH</span>
+  </footer>
+
+  <div class="window-transition" id="windowTransition" aria-hidden="true">
+    <div class="transition-line"></div>
+    <div class="transition-label" id="transitionLabel">ASHENENCE</div>
+  </div>
+
+  <div class="modal-bg" id="modalBg" aria-hidden="true">
+    <div class="fruit-modal">
+      <div class="modal-top">
+        <div><span id="modalSide">ADD TO YOUR OFFER</span><h3>Choose fruit.</h3></div>
+        <button id="closeModal">×</button>
+      </div>
+      <div class="fruit-mode-switch" id="fruitModeSwitch">
+        <button class="active" data-mode="normal">PHYSICAL</button>
+        <button data-mode="perm">PERMANENT</button>
+      </div>
+      <input id="fruitSearch" class="fruit-search" type="search" placeholder="SEARCH FRUIT...">
+      <div class="fruit-picker" id="fruitPicker"></div>
+    </div>
+  </div>
+
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+  <div class="owner-profile-view" id="ownerProfile" aria-hidden="true">
+    <div class="owner-profile-frame">
+      <div class="owner-profile-bar">
+        <button class="owner-profile-back" data-close-owner>← BACK TO OWNERS</button>
+        <span>ASHENENCE / OWNER PROFILE</span>
+        <span id="ownerProfileIndex">01 / 02</span>
+      </div>
+
+      <div class="owner-profile-layout">
+        <div class="owner-profile-art-wrap">
+          <div class="owner-profile-art" id="ownerProfileArt" aria-hidden="true"></div>
+          <div class="owner-profile-art-label" id="ownerProfileArtLabel">CXSH</div>
+        </div>
+
+        <div class="owner-profile-copy">
+          <p class="owner-profile-kicker" id="ownerProfileRole">ABSOLUTE DIVINITY / OWNER</p>
+          <h3 id="ownerProfileName">cxsh</h3>
+          <p class="owner-profile-bio" id="ownerProfileBio"></p>
+          <div class="owner-profile-rule"></div>
+          <div class="owner-profile-tags" id="ownerProfileTags"></div>
+          <p class="owner-profile-note">ASHENENCE LEADERSHIP</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="overlay-modal" id="rosterModal" aria-hidden="true">
+    <div class="modal-card roster-modal-card roster-readonly">
+      <button class="modal-close" data-close-roster>×</button>
+      <div class="roster-head">
+        <p class="red-label">OFFICIAL WAR TEAM</p>
+        <h3 id="rosterTitle">Team</h3>
+        <p class="roster-readonly-note">Official Ashenence roster. Team members will appear here once the roster is finalized.</p>
+      </div>
+      <div class="roster-list" id="rosterList"></div>
+      <div class="updates-status roster-status">
+        <span>OFFICIAL ROSTER</span>
+        <strong id="rosterCount">0 PLAYERS</strong>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.min.js"></script>
+</body>
+</html>
